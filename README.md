@@ -33,7 +33,7 @@ This driver provides:
 Clone the repository:
 
 ```
-git clone https://github.com/MoradSayed/MR76_Radar.git
+git clone https://github.com/MoradSinger/MR76_Radar.git
 ```
 
 ## Basic usage
